@@ -32,7 +32,7 @@
     "@types/react-dom": "^19",
     "@workspace/eslint-config": "*",
     "@workspace/typescript-config": "*",
-    "eslint": "^10",
+    "eslint": "^10.17.0",
     "typescript": "^5"
   }
 }
